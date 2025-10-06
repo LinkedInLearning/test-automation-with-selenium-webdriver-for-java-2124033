@@ -1,44 +1,156 @@
-# Test Automation with Selenium WebDriver for Java
-This is the repository for the LinkedIn Learning course `Test Automation with Selenium WebDriver for Java`. The full course is available from [LinkedIn Learning][lil-course-url].
 
-![lil-thumbnail-url]
+# QA Automation
+<details>  
+<summary>Selenium Practice</summary>
+<details>
+<summary>Locators</summary>
 
-## Course Description
+##  Locators:
+ - [X] ID locator
+ - [X] Name Locator
+ - [X] PartialText locator
+ - [X] LinkText locator
+ - [X] className locator
+ - [X] tagName locator
+ - [ ] cssSelector locator(Dynamic Locators)
+ - [ ] xpath locator(Dynamic Locators)
+</details>
+<details>
+<summary> Selenium Methods </summary>
 
-<p>Selenium WebDriver is a trusted, open-source tool that's great for anyone looking to automate web applications. In this course, learn from certified Java developer Angie Jones to master Selenium WebDriver for efficient web testing. Angie guides you through locating and interacting with web elements, managing element states, and implementing effective wait strategies. Also, dive into browser interactions, use of Actions APIs, and the Page Object Model for creating maintainable test frameworks. With hands-on challenges in each chapter, this course ensures you gain practical experience and confidence in automating web tests.</p>
-<p>This course is integrated with GitHub Codespaces, an instant cloud developer environment that offers all the functionality of your favorite IDE without the need for any local machine setup. With GitHub Codespaces, you can get hands-on practice from any machine, at any time—all while using a tool that you’ll likely encounter in the workplace. Check out the “Using GitHub Codespaces” video to learn how to get started.</p>
+## 1. Get Methods:
+- [X] Get Url
+- [X] Get Title
+- [X] Get Current Url
+- [X] Get PageSource
+- [X] Get Window Handle
+- [ ] Get Window Handles
 
-_See the readme file in the main branch for updated instructions and information._
-## Instructions
-This repository has branches for each of the videos in the course. You can use the branch pop up menu in github to switch to a specific branch and take a look at the course at that stage, or you can add `/tree/BRANCH_NAME` to the URL to go to the branch you want to access.
+## 2. Conditional Methods:
+- [X] isDisplayed
+- [X] isSelected
+- [X] isEnabled
 
-## Branches
-The branches are structured to correspond to the videos in the course. The naming convention is `CHAPTER#_MOVIE#`. As an example, the branch named `02_03` corresponds to the second chapter and the third video in that chapter. 
-Some branches will have a beginning and an end state. These are marked with the letters `b` for "beginning" and `e` for "end". The `b` branch contains the code as it is at the beginning of the movie. The `e` branch contains the code as it is at the end of the movie. The `main` branch holds the final state of the code when in the course.
+## 3. Browser Methods:
+- [X] Close
+- [X] Quit
 
-When switching from one exercise files branch to the next after making changes to the files, you may get a message like this:
+## 4. Wait Commands: 
+- [ ] Implicit Wait
+- [ ] Explicit Wait/Fluent Wait
+- [ ] Synchronization/Thread.
 
-    error: Your local changes to the following files would be overwritten by checkout:        [files]
-    Please commit your changes or stash them before you switch branches.
-    Aborting
+## 5. Navigational Commands:
+- [X] Navigate To
+- [X] Navigate Back
+- [X] Navigate Forward
+- [X] Navigate refresh
+</details>
+<details>
+<summary>Checkboxes</summary>
 
-To resolve this issue:
-	
-    Add changes to git using this command: git add .
-	Commit changes using this command: git commit -m "some message"
+- [X] Checkboxes
+</details>
+<details>
+<summary>Alerts/ Pop-up</summary>
 
- ## Instructor
+- [X] Alerts Declaration
+- [X] Normal Alert (Accept)
+- [X] Confirmational Alert (Accept,Dismiss)
+- [X] Prompt Alert (Input box)
+</details>
 
-Angie Jones
+<details>
+<summary>Handling Iframe</summary>
 
-Test Automation Architect, Java Champion, and Master Inventor
-                            
+- [ ] Iframe Handling
+</details>
 
-Check out my other courses on [LinkedIn Learning](https://www.linkedin.com/learning/instructors/angie-jones?u=104).
+<details>
+<summary>Dropdown Box</summary>
+
+- [X] Select Dropdown
+- [X] Bootstrap Dropdown
+- [ ] Hidden Dropdown
+</details>
+
+<details>
+<summary>Web Tables</summary>
+
+- [X] Static Web Tables
+- [ ] Dynamic Web Tables
+- [ ] Tables with Pagination
+</details>
+
+<details>
+<summary>Mouse Actions</summary>
+
+- [X] Mouse Hover
+- [X] Right Click/Context Click
+- [X] Double Click
+- [X] Drag & Drop
+</details>
+
+<details>
+<summary>Keyboard Actions</summary>
+
+- [x] Control
+- [x] Tab
+</details>
+
+<details>
+<summary>JavaScript Executor</summary>
+
+- [ ] JavaScript Executor
+- [ ] Scroll the page till element is visible
+- [ ] Scroll the page till end of the page
+- [ ] Scroll up to initial position
+</details>
+
+<details>
+<summary>Capturing Screenshots</summary>
+
+- [ ] Full Screenshots
+- [ ] Screenshot of specific section
+- [ ] Screenshot of Web Element
+</details>
+
+## Automation Script
+- [X] Login Automation
+- [X] Ticket Booking Automation(Blaze Demo)
+- [ ] Sauce Demo 
 
 
-[0]: # (Replace these placeholder URLs with actual course URLs)
+</details>
 
-[lil-course-url]: https://www.linkedin.com/learning/test-automation-with-selenium-webdriver-for-java
-[lil-thumbnail-url]: https://media.licdn.com/dms/image/v2/D560DAQGlx2WkvENrCA/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1729273882423?e=2147483647&v=beta&t=-O5JSWZNG3k4KJ0CYGZz_PmJlDvHCEI0mCxFR73xyE0
+<details>
+<summary>SDET</summary>
+<details>
+<summary>Programming Languages</summary>
 
+- [ ] Python  
+- [ ] Java 
+</details>
+
+<details>
+<summary>Automation Tools</summary>
+
+- [ ] PyTest  
+- [ ] TestNG
+- [ ] Selenium
+</details>
+<details>
+<summary>API Testing</summary>
+
+- [ ] Postman  
+- [ ] RestAssured
+
+</details>
+<details>
+<summary>CI/CD</summary>
+
+- [ ] Git 
+- [ ] Jenkins
+- [ ] Github Actions
+</details>
+</details>
